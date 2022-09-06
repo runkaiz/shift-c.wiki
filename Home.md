@@ -1,0 +1,19 @@
+Welcome to the shift-c wiki!
+
+> This is very much a work in progress.
+
+# Intervention Strategies
+
+This is a non-exhaustive and most definitely not proofread (or fact-checked professionally) of possible intervention methods Shift-C might utilize.
+I also have not organized and cleared out some clutter. Some of the procedures might be there to control their respective experiments instead of being an effective strategy.
+
+* Emma van Andel , Denise Bijlenga , Suzan W. N. Vogel , Aartjan T. F. Beekman & J. J. Sandra Kooij (2020): Effects of chronotherapy on circadian rhythm and ADHD symptoms in adults with attention-deficit/hyperactivity disorder and delayed sleep phase syndrome: a randomized clinical trial, Chronobiology International, DOI: 10.1080/07420528.2020.1835943
+    * Melatonin as chronotherapeutics
+         * 0.5 mg every day for three weeks
+         * Taken 3 hours before baseline bedtime on the first week, four on the second, five on the third
+         * Sleep as soon as feeling tired
+
+    * Bright light treatment (BLT)
+        * 30 minutes of 10,000 lux bright light between 8 and 9 am can advance DLMO by an _extra_ 30 minutes.
+        * The "extra" on the above point refers to the fact that it is based on existing effects caused by the use of melatonin (0.5 mg).
+        * __Important__: According to the paper, the light is positioned 20 cm in front of the eyes. I think this is highly impractical in the real world.
