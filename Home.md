@@ -8,8 +8,9 @@ This is a non-exhaustive and most definitely not proofread (or fact-checked prof
 I also have not organized and cleared out some clutter. Some of the procedures might be there to control their respective experiments instead of being an effective strategy.
 
 * Chronotherapeutic Regimens
-    * advance or delay target bedtime 30 minutes each day throughout the plan.
+    * Advance or delay target bedtime 30 minutes each day throughout the plan.
     * Changes in time can be adjusted according to the effectiveness of how an individual is at following the plan.
+    * Expect user to self report to evaluate the effectiveness of the plan.
 
 * Emma van Andel , Denise Bijlenga , Suzan W. N. Vogel , Aartjan T. F. Beekman & J. J. Sandra Kooij (2020): Effects of chronotherapy on circadian rhythm and ADHD symptoms in adults with attention-deficit/hyperactivity disorder and delayed sleep phase syndrome: a randomized clinical trial, Chronobiology International, DOI: 10.1080/07420528.2020.1835943
     * Melatonin as chronotherapeutics
