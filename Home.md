@@ -7,10 +7,11 @@ Welcome to the shift-c wiki!
 This is a non-exhaustive and most definitely not proofread (or fact-checked professionally) of possible intervention methods Shift-C might utilize.
 I also have not organized and cleared out some clutter. Some of the procedures might be there to control their respective experiments instead of being an effective strategy.
 
-* Chronotherapeutic Regimens
-    * Advance or delay target bedtime 30 minutes each day throughout the plan.
-    * Changes in time can be adjusted according to the effectiveness of how an individual is at following the plan.
-    * Expect user to self report to evaluate the effectiveness of the plan.
+* Bartlett, D.J., Biggs, S.N. and Armstrong, S.M. (2013), Circadian rhythm disorders among adolescents: assessment and treatment options. Medical Journal of Australia, 199: S16-S20. https://doi.org/10.5694/mja13.10912
+    * Chronotherapeutic Regimens
+        * Advance or delay target bedtime 30 minutes each day throughout the plan.
+        * Changes in time can be adjusted according to the effectiveness of how an individual is at following the plan.
+        * Expect user to self report to evaluate the effectiveness of the plan.
 
 * Emma van Andel , Denise Bijlenga , Suzan W. N. Vogel , Aartjan T. F. Beekman & J. J. Sandra Kooij (2020): Effects of chronotherapy on circadian rhythm and ADHD symptoms in adults with attention-deficit/hyperactivity disorder and delayed sleep phase syndrome: a randomized clinical trial, Chronobiology International, DOI: 10.1080/07420528.2020.1835943
     * Melatonin as chronotherapeutics
