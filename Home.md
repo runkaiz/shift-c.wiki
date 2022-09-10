@@ -7,6 +7,11 @@ Welcome to the shift-c wiki!
 This is a non-exhaustive and most definitely not proofread (or fact-checked professionally) of possible intervention methods Shift-C might utilize.
 I also have not organized and cleared out some clutter. Some of the procedures might be there to control their respective experiments instead of being an effective strategy.
 
+* Richardson, C. E., Gradisar, M., Short, M. A., & Lang, C. (2017). Can exercise regulate the circadian system of adolescents? Novel implications for the treatment of delayed sleep-wake phase disorder. Sleep Medicine Reviews, 34, 122–129. https://doi.org/10.1016/j.smrv.2016.06.010
+    * Exercise
+        * Limit exercise or physically demanding activities before bed time
+        * Exercise in the morning could advance the circadian rhythm
+
 * Bartlett, D.J., Biggs, S.N. and Armstrong, S.M. (2013), Circadian rhythm disorders among adolescents: assessment and treatment options. Medical Journal of Australia, 199: S16-S20. https://doi.org/10.5694/mja13.10912
     * Chronotherapeutic Regimens
         * Advance or delay target bedtime 30 minutes each day throughout the plan.
